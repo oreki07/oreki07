@@ -9,7 +9,13 @@
 ---
 ### `> whoami`
 
+<img align="right" width="210" src="./hacker.gif" alt="Pixel art hacker terminal" />
+
 I'm a B.Tech CSE (Cyber Security) student at **LNCT&S, Bhopal**, focused on offensive security, web application pentesting, and building security tools. I spend most of my time breaking labs on TryHackMe, PortSwigger, and Hack The Box, then documenting what works.
+
+<br clear="right"/>
+
+
 
 <table>
   <tr>
