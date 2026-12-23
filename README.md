@@ -40,6 +40,13 @@ I'm a B.Tech CSE (Cyber Security) student at **LNCT&S, Bhopal**, focused on offe
 [!] Setup   : Arch Linux + Hyprland | Kali Linux
 [!] Active  : Phishing_URL_Detector · secfileshare · CTFs 
 ```
+<p align="center">
+  <a href="#-arsenal"><code>SKILLS</code></a> ·
+  <a href="#-featured_builds"><code>PROJECTS</code></a> ·
+  <a href="#-mission_log"><code>CERTS</code></a> ·
+  <a href="#-connect"><code>CONTACT</code></a>
+</p>
+
 ---
 
 ### `> arsenal`
@@ -90,6 +97,18 @@ Secure file-sharing utility built with a security-first mindset.
 
 ---
 
+<details>
+<summary><code>▸ Phishing_URL_Detector: what / how / run</code></summary>
+
+* **What:** ML-based web app that detects phishing URLs with ~91.57% training accuracy.
+* **How:** Extracts lexical & URL features, runs them through a trained Scikit-learn model served via Flask.
+* **Run:**
+  ```bash
+  git clone [https://github.com/oreki07/Phishing_URL_Detector](https://github.com/oreki07/Phishing_URL_Detector)
+  cd Phishing_URL_Detector && pip install -r requirements.txt && python app.py
+  ```
+  ---
+
 ### `> mission_log`
 
 *  **Oracle Cloud Infrastructure 2025** — Certified Generative AI Professional
@@ -112,3 +131,15 @@ Secure file-sharing utility built with a security-first mindset.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/uttkarsh-t-492957267/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:uttkarshtiwari0508@gmail.com)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/hack.reki)
+
+---
+
+
+<details>
+  <summary><code>$ cat ~/.config/hypr/rig.conf</code> (click to expand setup notes)</summary>
+
+  - **Compositor / OS:** Arch Linux + Hyprland (plus Kali VM for isolated lab work)
+  - **Proxy & Recon:** Burp Suite, Caido, Nmap, Gobuster, Wireshark
+  - **Workflow:** Hypothesis-driven testing, reproducible PoCs, clean reporting
+
+</details>
