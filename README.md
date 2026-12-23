@@ -97,18 +97,6 @@ Secure file-sharing utility built with a security-first mindset.
 
 ---
 
-<details>
-<summary><code>▸ Phishing_URL_Detector: what / how / run</code></summary>
-
-* **What:** ML-based web app that detects phishing URLs with ~91.57% training accuracy.
-* **How:** Extracts lexical & URL features, runs them through a trained Scikit-learn model served via Flask.
-* **Run:**
-  ```bash
-  git clone [https://github.com/oreki07/Phishing_URL_Detector](https://github.com/oreki07/Phishing_URL_Detector)
-  cd Phishing_URL_Detector && pip install -r requirements.txt && python app.py
-  ```
-  ---
-
 ### `> mission_log`
 
 *  **Oracle Cloud Infrastructure 2025** — Certified Generative AI Professional
