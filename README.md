@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=16D99B&center=true&vCenter=true&width=650&lines=Recon+%E2%86%92+Enumerate+%E2%86%92+Exploit+%E2%86%92+Report+%E2%86%92+Repeat;B.Tech+CSE+(Cyber+Security)+%7C+LNCT%26S+Bhopal;Arch+Linux+%2B+Hyprland+%7C+Kali+Linux;Hunting+XSS+%7C+SQLi+%7C+CSRF+%7C+Web+Cache+Bugs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=16D99B&center=true&vCenter=true&width=650&lines=Recon+%E2%86%92+Enumerate+%E2%86%92+Exploit+%E2%86%92+Report+%E2%86%92+Repeat;B.Tech+CSE+(Cyber+Security);Arch+Linux+%2B+Hyprland+%7C+Kali+Linux;Hunting+XSS+%7C+SQLi+%7C+CSRF+%7C+Web+Cache+Bugs" alt="Typing SVG" />
 </p>
 
 ---
@@ -45,23 +45,70 @@ I'm a B.Tech CSE (Cyber Security) student at **LNCT&S, Bhopal**, focused on offe
 ### `> arsenal`
 
 #### 🛡️ Security Tools & Platforms
-<p>
-  <img src="[https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Nmap-0C1421?style=for-the-badge&logo=nmap&logoColor=00d9f5](https://img.shields.io/badge/Nmap-0C1421?style=for-the-badge&logo=nmap&logoColor=00d9f5)" />
-  <img src="[https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black](https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)" />
-  <img src="[https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)" />
+
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-0C1421?style=for-the-badge&logo=nmap&logoColor=00d9f5)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
+![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
+![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
+
+####  Languages & Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+---
+
+### `> featured_builds`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+####  [Phishing_URL_Detector](https://github.com/oreki07/Phishing_URL_Detector)
+`Python` · `Flask` · `Scikit-learn` · `Joblib`
+
+Machine-learning web app that extracts URL features to classify malicious links (~91.57% training accuracy).
+
+</td>
+    <td width="50%" valign="top">
+
+####  [secfileshare](https://github.com/oreki07/secfileshare)
+`TypeScript` · `Web Security`
+
+Secure file-sharing utility built with a security-first mindset.
+
+</td>
+  </tr>
+</table>
+
+---
+
+### `> mission_log`
+
+*  **Oracle Cloud Infrastructure 2025** — Certified Generative AI Professional
+*  **Cisco Networking Academy** — Completed all 3 CCNA modules (Intro to Networks, SRWE, ENSA)
+*  **Cyber Smart AI Prime Program** — Cyber Suraksha Plus (Cisco CSR, DSCI & NIIT Foundation)
+*  **Active Labs** — TryHackMe · PortSwigger Web Security Academy · Hack The Box · CylabAcademy
+
+---
+
+### `> telemetry`
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=oreki07&theme=tokyonight&background=080d17&border=101b2b&ring=00d9f5&fire=16d99b&currStreakLabel=00d9f5&hide_border=false" alt="GitHub Streak" />
 </p>
 
-#### ⚙️ Languages & Stack
-<p>
-  <img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)" />
-  <img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)" />
-</p>
+---
+
+### `> connect`
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/uttkarsh-t-492957267/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:uttkarshtiwari0508@gmail.com)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/hack.reki)
